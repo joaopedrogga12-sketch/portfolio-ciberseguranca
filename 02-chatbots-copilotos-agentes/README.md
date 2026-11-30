@@ -64,4 +64,60 @@ Esses conhecimentos poderão contribuir para minha organização, produtividade,
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 02 — Como uma Boa Pergunta Muda Tudo
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender o funcionamento dos chatbots e a importância de elaborar perguntas claras e contextualizadas para obter respostas mais relevantes.
+
+### 🤖 O conceito de Chatbot
+
+Um chatbot é uma ferramenta que permite interagir com a Inteligência Artificial por meio de conversas, realizando perguntas e recebendo respostas com base nas informações disponíveis.
+
+A qualidade das respostas pode variar de acordo com a clareza, o contexto e o nível de detalhamento da pergunta.
+
+### 📝 O que é um prompt?
+
+Prompt é uma pergunta, instrução ou solicitação fornecida à Inteligência Artificial para orientar sua resposta.
+
+Um bom prompt pode conter:
+
+- Contexto da solicitação.
+- Objetivo que se deseja alcançar.
+- Informações relevantes.
+- Instruções específicas.
+- Formato de resposta esperado.
+
+### 💻 Exemplo de aplicação
+
+**Pergunta genérica:**
+
+> Como começar na área de tecnologia?
+
+**Pergunta contextualizada:**
+
+> Sou estudante de Sistemas de Informação, tenho interesse em cibersegurança e disponibilidade de uma hora por dia para estudar. Quais conhecimentos devo adquirir inicialmente? Organize a resposta em cinco tópicos e utilize uma linguagem simples.
+
+A segunda pergunta fornece mais informações, permitindo que a IA produza uma resposta mais direcionada às necessidades do usuário.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi que a qualidade das respostas de um chatbot depende, em grande parte, da maneira como elaboramos nossas perguntas.
+
+Aprendi que fornecer contexto, definir objetivos e especificar o formato da resposta pode ajudar a obter resultados mais relevantes e personalizados.
+
+Também compreendi que saber formular boas perguntas é uma habilidade importante para utilizar a Inteligência Artificial de maneira eficiente nos estudos e na carreira profissional.
+
+Mesmo com um bom prompt, é importante verificar as informações fornecidas pela IA.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
