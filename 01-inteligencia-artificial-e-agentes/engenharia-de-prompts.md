@@ -159,3 +159,33 @@ Compreendi que a Engenharia de Prompts pode ser aplicada em atividades do cotidi
 ### 📌 Status
 
 Aula estudada — demonstração da professora registrada.
+
+---
+
+## 📖 Aula 08 — Cuidados na Aplicação de Prompts
+
+### 🎯 Objetivo da aula
+
+Compreender os riscos das alucinações em modelos de linguagem e a importância de avaliar criticamente suas respostas.
+
+### 🧠 Alucinações da Inteligência Artificial
+
+Alucinações ocorrem quando um modelo gera informações incorretas ou inventadas, apresentando-as de maneira aparentemente convincente.
+
+### 💻 Demonstração da aula
+
+A professora apresentou uma pergunta ao Microsoft Copilot baseada em uma premissa fictícia: peixes que respiram fogo e seus possíveis impactos na flora submarina.
+
+Na resposta exibida, a ferramenta reconheceu a situação como hipotética. O exemplo ajuda a compreender a importância de distinguir fatos de cenários imaginários.
+
+### 💡 O que aprendi
+
+Compreendi que os modelos de linguagem podem gerar informações incorretas e que suas respostas não devem ser aceitas automaticamente como verdadeiras.
+
+### 🔐 Boas práticas e relação com a cibersegurança
+
+Como complemento ao conteúdo estudado, é importante verificar informações em fontes confiáveis, avaliar as premissas dos prompts e validar resultados antes de utilizá-los em decisões técnicas ou análises de segurança.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
