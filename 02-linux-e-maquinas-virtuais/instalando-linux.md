@@ -10,7 +10,7 @@
 - [x] Instalando o VirtualBox.
 - [x] Criando máquinas virtuais.
 - [x] Instalando o Linux Ubuntu em MV.
-- [ ] Desligando máquina virtual — salvar estado.
+- [x] Desligando máquina virtual — salvar estado.
 - [ ] Criando uma conta na AWS.
 - [ ] AWS — criando uma máquina virtual em nuvem (EC2).
 - [ ] Utilizando o WSL.
@@ -133,3 +133,47 @@ Compreendi que uma máquina virtual permite instalar e configurar um sistema ope
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada. Instalação pessoal e configurações específicas ainda não confirmadas.
+
+---
+
+## 📖 Aula 06 — Desligando máquina virtual — Salvar Estado
+
+### 🎯 Objetivo da aula
+
+Compreender como desligar, iniciar e preservar o estado de uma máquina virtual corretamente.
+
+### 💻 Demonstração prática
+
+O professor demonstrou o desligamento e a retomada de uma máquina virtual no VirtualBox, incluindo a opção de salvar seu estado.
+
+### ⚙️ Formas de encerramento
+
+- **Shutdown:** desligamento ordenado do sistema operacional.
+- **Salvar estado:** preserva o estado de execução para retomada posterior.
+- **Desligamento forçado:** interrompe a execução abruptamente e pode causar perda de dados.
+
+### 📝 Configurações observadas na máquina virtual do professor
+
+| Recurso | Configuração |
+|---|---|
+| Sistema operacional | Ubuntu 64 bits |
+| Memória RAM | 1024 MB |
+| Disco virtual | VDI, 20 GB |
+| Rede | Modo Bridge |
+| Aceleração | VT-x/AMD-V |
+
+### ⌨️ Comando complementar
+
+```bash
+sudo shutdown -h now
+```
+
+O comando solicita o desligamento imediato e ordenado do Linux. Registrado como referência técnica complementar, não como comando executado pessoalmente.
+
+### 💡 O que aprendi
+
+Compreendi a importância de desligar corretamente uma máquina virtual e a diferença entre encerrar o sistema operacional e salvar seu estado para continuar as atividades posteriormente.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada.
