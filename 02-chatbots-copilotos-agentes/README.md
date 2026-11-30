@@ -144,6 +144,56 @@ Também compreendi a importância de fornecer informações relevantes, comparar
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 04 — Quando a IA Entra no Seu Fluxo de Trabalho
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender o funcionamento dos copilotos de Inteligência Artificial e como sua integração com outras ferramentas pode contribuir para a produtividade.
+
+### 🤝 O que são copilotos de IA?
+
+Copilotos são ferramentas de Inteligência Artificial que auxiliam o usuário durante a execução de suas atividades, oferecendo sugestões e melhorias de acordo com o contexto do trabalho.
+
+Diferentemente do uso tradicional de um chatbot, o copiloto pode estar integrado diretamente ao ambiente em que o usuário está trabalhando.
+
+### 🔗 Integração com outras ferramentas
+
+Os copilotos podem utilizar informações de diferentes ferramentas, dependendo das integrações disponíveis e das permissões concedidas.
+
+Alguns exemplos apresentados são:
+
+- Google Docs: auxílio na criação e edição de documentos.
+- Google Drive: utilização de arquivos como referência.
+- Gmail: utilização de informações de e-mails como contexto.
+
+Essas integrações permitem oferecer sugestões mais contextualizadas e personalizadas.
+
+### 💻 Proposta de aplicação prática
+
+Utilizar um copiloto integrado ao Google Docs para transformar os conhecimentos e objetivos definidos nas aulas anteriores em um plano de estudos estruturado.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi que os copilotos de Inteligência Artificial podem auxiliar o usuário em tempo real durante a realização de suas atividades.
+
+Aprendi que a integração com ferramentas como Gmail, Google Drive e Google Docs permite utilizar informações relevantes para gerar sugestões mais contextualizadas.
+
+Também compreendi que os copilotos podem melhorar a produtividade, reduzir tarefas repetitivas e facilitar a organização dos estudos e do trabalho.
+
+### 🔐 Relação com a cibersegurança
+
+Ao utilizar copilotos integrados a outras ferramentas, é importante verificar as permissões de acesso e proteger informações pessoais, profissionais e confidenciais.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
 
