@@ -6,7 +6,7 @@
 ## 📝 Conteúdos estudados
 
 - [x] Distribuições utilizadas no curso.
-- [ ] Realizando o download do VirtualBox.
+- [x] Realizando o download do VirtualBox.
 - [ ] Instalando o VirtualBox.
 - [ ] Criando máquinas virtuais.
 - [ ] Instalando o Linux Ubuntu em MV.
@@ -37,3 +37,38 @@ Como complemento, a virtualização permite preparar um ambiente de estudos sepa
 ### 📌 Status
 
 Conteúdo introdutório registrado. Instalação e criação de máquinas virtuais ainda não documentadas como atividades realizadas pessoalmente.
+
+---
+
+## 📖 Aula 02 — Realizando o download do VirtualBox
+
+### 🎯 Objetivo da aula
+
+Compreender o conceito de virtualização e conhecer o VirtualBox como ferramenta para preparar máquinas virtuais.
+
+### 🖥️ O que é uma máquina virtual?
+
+Uma máquina virtual é um ambiente computacional criado por software que disponibiliza recursos de hardware virtualizados. Nesse ambiente, é possível instalar um sistema operacional e executar aplicativos utilizando parte dos recursos do computador físico.
+
+### ⚙️ Conceitos de virtualização
+
+- **Host:** computador e sistema operacional que hospedam a máquina virtual.
+- **Guest:** sistema operacional convidado executado na máquina virtual.
+- **VirtualBox:** software de virtualização que permite criar e gerenciar máquinas virtuais.
+- **Recursos virtualizados:** processamento, memória RAM, armazenamento e outros dispositivos disponibilizados à máquina virtual.
+
+### 💻 Demonstração da aula
+
+O professor apresentou o site oficial do VirtualBox para iniciar a preparação do ambiente de virtualização.
+
+### 💡 O que aprendi
+
+Compreendi que é possível instalar um sistema operacional e outros programas dentro de uma máquina virtual, utilizando recursos do computador físico. Aprendi que o VirtualBox permite preparar um ambiente separado do sistema operacional principal para estudar Linux.
+
+### 🔐 Relação com a cibersegurança
+
+Como complemento, máquinas virtuais podem ser utilizadas para montar laboratórios de testes em ambientes controlados. O isolamento depende das configurações adotadas e não é absoluto.
+
+### 📌 Status
+
+Conteúdo estudado — demonstração registrada. Download e instalação pessoal ainda não confirmados.
