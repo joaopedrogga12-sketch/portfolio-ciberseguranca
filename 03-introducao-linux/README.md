@@ -19,7 +19,7 @@ Este espaço será utilizado para documentar meus estudos sobre sistemas operaci
 ## 📝 Conteúdos estudados
 
 - [x] O que é um sistema operacional.
-- [ ] O que é o Linux.
+- [x] O que é o Linux.
 - [ ] Diferenças entre o Linux Desktop e Linux Server.
 - [ ] Materiais de apoio e questionário.
 
