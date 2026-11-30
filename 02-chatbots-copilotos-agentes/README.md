@@ -18,7 +18,8 @@ Este espaço será utilizado para documentar meus estudos sobre ferramentas de I
 
 ## 📝 Conteúdos estudados
 
-- [x] Pergunte e Receba Respostas Inteligentes (Chatbots).
+- [x] Sua Jornada com IA Começa Aqui.
+- [ ] Pergunte e Receba Respostas Inteligentes (Chatbots).
 - [ ] Trabalhe Lado a Lado (Copilotos).
 - [ ] Delegue e Acompanhe (Agentes).
 
