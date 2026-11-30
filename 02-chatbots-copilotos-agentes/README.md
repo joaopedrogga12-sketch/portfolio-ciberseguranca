@@ -236,6 +236,59 @@ O usuário continua responsável por revisar e validar as sugestões apresentada
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 06 — Escrevendo Emails e Código com Sugestões em Tempo Real
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender como os copilotos de Inteligência Artificial podem auxiliar na escrita de e-mails e no desenvolvimento de software.
+
+### 🛠️ Ferramentas apresentadas
+
+- Gmail.
+- Visual Studio Code (VS Code).
+- GitHub Copilot.
+
+### 📧 Aplicação na escrita de e-mails
+
+Durante a aula, foi demonstrado como a Inteligência Artificial pode auxiliar na elaboração de e-mails, oferecendo sugestões de palavras e frases enquanto o usuário escreve.
+
+Esse recurso pode contribuir para a produtividade e facilitar a comunicação profissional.
+
+### 💻 Aplicação no desenvolvimento de software
+
+O professor demonstrou como um copiloto integrado ao Visual Studio Code pode auxiliar durante o desenvolvimento de código em Python.
+
+A ferramenta pode interpretar o contexto do código e os comentários escritos pelo desenvolvedor para sugerir possíveis implementações.
+
+Algumas possibilidades de utilização são:
+
+- Autocompletar trechos de código.
+- Sugerir implementações com base em comentários.
+- Auxiliar na criação de variáveis e funções.
+- Reduzir tarefas repetitivas durante a programação.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi que os copilotos de Inteligência Artificial podem atuar em diferentes ambientes de trabalho, desde a escrita de e-mails até o desenvolvimento de software.
+
+Aprendi que essas ferramentas utilizam o contexto da atividade para oferecer sugestões em tempo real, contribuindo para a produtividade do usuário.
+
+Também compreendi que o desenvolvedor continua responsável por entender, revisar e testar os códigos sugeridos pela Inteligência Artificial.
+
+### 🔐 Relação com a cibersegurança
+
+É importante verificar se os códigos sugeridos pela IA apresentam vulnerabilidades e evitar compartilhar senhas, chaves de API ou informações confidenciais com essas ferramentas.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
 
