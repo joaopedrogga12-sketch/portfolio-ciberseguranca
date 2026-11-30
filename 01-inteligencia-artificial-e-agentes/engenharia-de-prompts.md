@@ -8,11 +8,11 @@
 - [x] Introdução.
 - [x] Visão Geral da Engenharia de Prompts.
 - [x] Aplicações Práticas da Engenharia de Prompts.
-- [ ] Leve seus Prompts ao Próximo Nível.
+- [x] Leve seus Prompts ao Próximo Nível.
 
 ## 📈 Status
 
-🟡 Curso em andamento — 75%.
+🟢 Curso concluído — 100%.
 
 ---
 
@@ -216,3 +216,5 @@ Aula estudada — anotações registradas.
 Ao longo do curso, aprendi sobre tokenização, mecanismos de atenção, janela de contexto, estruturação de prompts, aplicações cotidianas e cuidados com alucinações. Compreendi a importância de formular instruções claras e avaliar criticamente as respostas da IA.
 
 Pretendo aprofundar meus conhecimentos em técnicas de Engenharia de Prompts e parâmetros de inferência.
+
+**Materiais de apoio:** concluídos, conforme registro de progresso na DIO.
