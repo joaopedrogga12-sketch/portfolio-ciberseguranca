@@ -8,7 +8,7 @@
 - [x] Distribuições utilizadas no curso.
 - [x] Realizando o download do VirtualBox.
 - [x] Instalando o VirtualBox.
-- [ ] Criando máquinas virtuais.
+- [x] Criando máquinas virtuais.
 - [ ] Instalando o Linux Ubuntu em MV.
 - [ ] Desligando máquina virtual — salvar estado.
 - [ ] Criando uma conta na AWS.
@@ -84,3 +84,30 @@ Acompanhei a demonstração de instalação do VirtualBox, preparando o ambiente
 ### 📌 Status
 
 Videoaula estudada — demonstração registrada. Instalação pessoal ainda não confirmada.
+
+---
+
+## 📖 Aula 04 — Criando máquinas virtuais
+
+### 🎯 Objetivo da aula
+
+Compreender o processo de criação e preparação de uma máquina virtual no VirtualBox para instalar o Linux.
+
+### 💻 Demonstração prática
+
+O professor demonstrou a criação e inicialização de uma máquina virtual destinada ao Ubuntu, utilizando o VirtualBox. Também abordou a utilização de comandos no prompt de comando do Windows (CMD).
+
+### ⚙️ Conceitos complementares
+
+- Seleção do sistema operacional convidado.
+- Configuração de memória RAM e recursos de processamento.
+- Preparação do armazenamento virtual.
+- Inicialização da máquina virtual.
+
+### 💡 O que aprendi
+
+Compreendi como o VirtualBox permite criar e preparar uma máquina virtual utilizando recursos do computador físico para executar um sistema operacional convidado.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada. Os comandos específicos, os valores das configurações e a execução pessoal não foram confirmados.
