@@ -12,7 +12,7 @@
 - [x] Instalando o Linux Ubuntu em MV.
 - [x] Desligando máquina virtual — salvar estado.
 - [x] Criando uma conta na AWS.
-- [ ] AWS — criando uma máquina virtual em nuvem (EC2).
+- [x] AWS — criando uma máquina virtual em nuvem (EC2).
 - [ ] Utilizando o WSL.
 - [ ] Questionário.
 
@@ -212,3 +212,41 @@ Antes de provisionar recursos, é importante verificar as condições vigentes d
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada. Criação de conta pessoal e contratação de serviços não confirmadas.
+
+---
+
+## 📖 Aula 08 — AWS: Criando uma máquina virtual em nuvem (EC2)
+
+### 🎯 Objetivo da aula
+
+Compreender como criar e configurar uma instância Linux na infraestrutura de computação em nuvem da AWS.
+
+### 💻 Demonstração prática
+
+O professor apresentou o serviço Amazon EC2 no console da AWS e demonstrou a configuração de uma instância, incluindo a criação de um par de chaves para autenticação remota.
+
+### ⚙️ Configurações observadas
+
+| Configuração | Opção apresentada |
+|---|---|
+| Serviço | Amazon EC2 |
+| Região | Norte da Virgínia |
+| Nome do par de chaves | Ubuntu-AWS |
+| Algoritmo selecionado | RSA |
+| Formato da chave privada | .pem (OpenSSH) |
+
+A interface também apresentou ED25519 como alternativa de algoritmo e .ppk como formato para utilização com PuTTY.
+
+### 💡 O que aprendi
+
+Compreendi que o Amazon EC2 permite criar máquinas virtuais utilizando a infraestrutura da AWS, diferentemente do VirtualBox, que utiliza os recursos do computador local.
+
+Aprendi também sobre a utilização de pares de chaves para autenticação no acesso remoto às instâncias Linux por SSH.
+
+### 🔐 Relação com a cibersegurança
+
+Como complemento técnico, é importante proteger a chave privada, restringir o acesso de rede ao necessário e verificar possíveis cobranças dos recursos provisionados. Chaves privadas não devem ser publicadas em repositórios Git.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada. Criação de instância e conexão SSH pessoais não confirmadas.
