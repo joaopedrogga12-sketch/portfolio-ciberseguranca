@@ -37,3 +37,35 @@ Compreendi que instruções claras e contextualizadas ajudam a obter respostas m
 ### 📌 Status
 
 Três aulas introdutórias estudadas — anotações registradas.
+
+---
+
+## 📖 Aula 04 — Como os Modelos de Linguagem "Entendem" um Prompt?
+
+### 🎯 Objetivo da aula
+
+Compreender como os modelos de linguagem processam instruções por meio da tokenização e do mecanismo de atenção.
+
+### 🧠 Mecanismo de atenção e contexto
+
+Os modelos de linguagem utilizam mecanismos de atenção para identificar relações entre tokens e atribuir diferentes pesos às informações relevantes do contexto, em vez de interpretar cada palavra isoladamente.
+
+Embora a atenção permita relacionar diferentes partes do texto, a geração da resposta geralmente ocorre token por token.
+
+### 🔤 Tokenização
+
+A tokenização divide o texto em unidades menores chamadas tokens, que podem representar palavras, partes de palavras ou sinais de pontuação.
+
+Na aula, a professora demonstrou o Tokenizer da OpenAI. No exemplo exibido, um texto de 135 caracteres foi dividido em 24 tokens para o modelo selecionado. A quantidade de tokens pode variar conforme o tokenizador utilizado.
+
+### 💻 Aplicação na revisão de textos
+
+O contexto e as instruções do prompt ajudam o modelo a identificar quais aspectos de um texto devem ser revisados, permitindo respostas mais direcionadas à solicitação.
+
+### 💡 O que aprendi
+
+Compreendi que os LLMs utilizam mecanismos de atenção para relacionar informações do contexto e que a tokenização permite representar o texto em unidades processáveis. Aprendi que entender esses conceitos ajuda a elaborar instruções mais eficazes, inclusive para revisar textos.
+
+### 📌 Status
+
+Aula estudada — demonstração da professora registrada.
