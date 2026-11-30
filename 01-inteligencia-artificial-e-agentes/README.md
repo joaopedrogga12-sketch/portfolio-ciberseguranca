@@ -8,6 +8,6 @@ Bootcamp Santander Cibersegurança do Zero à Prática — DIO.
 | [Fundamentos da IA Moderna](fundamentos-ia.md) | Concluído na DIO; documentação parcial |
 | [Chatbots, Copilotos e Agentes](chatbots-copilotos-agentes.md) | Concluído |
 | [Introdução à Engenharia de Prompts](engenharia-de-prompts.md) | Concluído — 100% |
-| [DIO Agent: Nunca Mais Estude Sozinho](dio-agent.md) | Em andamento |
+| [DIO Agent: Nunca Mais Estude Sozinho](dio-agent.md) | 75% |
 
 🟡 Módulo em andamento.
