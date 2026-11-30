@@ -11,7 +11,7 @@
 - [x] Criando máquinas virtuais.
 - [x] Instalando o Linux Ubuntu em MV.
 - [x] Desligando máquina virtual — salvar estado.
-- [ ] Criando uma conta na AWS.
+- [x] Criando uma conta na AWS.
 - [ ] AWS — criando uma máquina virtual em nuvem (EC2).
 - [ ] Utilizando o WSL.
 - [ ] Questionário.
@@ -177,3 +177,38 @@ Compreendi a importância de desligar corretamente uma máquina virtual e a dife
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada.
+
+---
+
+## 📖 Aula 07 — Criando uma conta na AWS
+
+### 🎯 Objetivo da aula
+
+Conhecer a plataforma Amazon Web Services (AWS) e acompanhar a criação de uma conta para utilização de serviços em nuvem.
+
+### ☁️ Demonstração da aula
+
+O professor apresentou o site da AWS, o processo de criação de conta e as ofertas de utilização gratuita disponíveis na época da gravação.
+
+### 🛠️ Serviços apresentados
+
+| Serviço | Finalidade |
+|---|---|
+| Amazon EC2 | Instâncias computacionais na nuvem. |
+| Amazon S3 | Armazenamento de objetos. |
+| Amazon RDS | Bancos de dados relacionais gerenciados. |
+| Amazon DynamoDB | Banco de dados NoSQL. |
+| AWS Lambda | Execução de código sem gerenciamento direto de servidores. |
+| Amazon SageMaker | Recursos para Machine Learning. |
+
+### 💡 O que aprendi
+
+Compreendi que a AWS disponibiliza recursos computacionais na nuvem, permitindo utilizar máquinas virtuais e outros serviços sem depender exclusivamente do hardware local.
+
+### 🔐 Cuidados complementares
+
+Antes de provisionar recursos, é importante verificar as condições vigentes de gratuidade, possíveis cobranças, permissões de acesso e proteção das credenciais. As ofertas exibidas na aula são históricas e não representam necessariamente as condições atuais.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada. Criação de conta pessoal e contratação de serviços não confirmadas.
