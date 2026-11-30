@@ -75,7 +75,7 @@ Videoaula estudada — demonstração do professor registrada.
 ### 📋 Próximas atividades práticas
 
 - [x] Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto.
-- [ ] Skill Destravar Desafio: Entenda os Desafios de Código.
+- [x] Skill Destravar Desafio: Entenda os Desafios de Código.
 - [ ] Skill Explicar Conceitos: Aprenda com Exemplos e Analogias.
 
 ---
@@ -97,6 +97,32 @@ O agente apresentou sugestões de ferramentas, etapas de desenvolvimento e orien
 Compreendi que os agentes de IA podem ajudar a interpretar requisitos, organizar ideias e dividir projetos em etapas menores.
 
 Aprendi que é possível solicitar orientações sem receber uma solução pronta, utilizando a IA como apoio ao aprendizado e ao desenvolvimento da autonomia.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada.
+
+---
+
+## 📖 Aula 06 — Skill Destravar Desafio: Entenda os Desafios de Código
+
+### 🎯 Objetivo da aula
+
+Compreender como o DIO Agent pode auxiliar na interpretação e resolução de desafios de programação, incentivando o aprendizado.
+
+### 💻 Demonstração prática
+
+O professor apresentou um desafio em JavaScript envolvendo a classificação de um aluno de acordo com sua média escolar.
+
+Ao fornecer o enunciado, uma imagem do desafio e a dificuldade encontrada, o agente apresentou explicações sobre estruturas condicionais (`if`, `else if` e `else`), utilizando exemplos e analogias para orientar o raciocínio.
+
+A solicitação foi estruturada para receber orientações sem obter a resposta pronta.
+
+### 💡 O que aprendi
+
+Compreendi que agentes de IA podem facilitar a interpretação de desafios de código, esclarecer conceitos de programação e orientar a construção de soluções.
+
+Aprendi que solicitar dicas e explicações, em vez de apenas pedir o código completo, pode contribuir para o desenvolvimento do raciocínio lógico e da autonomia na programação.
 
 ### 📌 Status
 
