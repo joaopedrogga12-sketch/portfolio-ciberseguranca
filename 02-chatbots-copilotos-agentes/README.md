@@ -95,16 +95,6 @@ Um bom prompt pode conter:
 
 ### 💻 Exemplo de aplicação
 
-**Pergunta genérica:**
-
-> Como começar na área de tecnologia?
-
-**Pergunta contextualizada:**
-
-> Sou estudante de Sistemas de Informação, tenho interesse em cibersegurança e disponibilidade de uma hora por dia para estudar. Quais conhecimentos devo adquirir inicialmente? Organize a resposta em cinco tópicos e utilize uma linguagem simples.
-
-A segunda pergunta fornece mais informações, permitindo que a IA produza uma resposta mais direcionada às necessidades do usuário.
-
 ### 💡 O que aprendi
 
 Nesta aula, compreendi que a qualidade das respostas de um chatbot depende, em grande parte, da maneira como elaboramos nossas perguntas.
