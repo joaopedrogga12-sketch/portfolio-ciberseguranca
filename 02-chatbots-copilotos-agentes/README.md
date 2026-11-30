@@ -331,6 +331,50 @@ Como os agentes podem executar ações e acessar arquivos, é importante control
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 08 — Recebendo seu Workspace de Estudos Pronto
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender na prática como um agente de Inteligência Artificial pode executar tarefas e organizar um ambiente de trabalho a partir de instruções fornecidas pelo usuário.
+
+### 🛠️ Ferramenta apresentada
+
+- Google Antigravity.
+
+### 💻 Demonstração prática
+
+Durante a aula, o professor utilizou um agente de IA para transformar um plano de estudos em PDF em um ambiente de estudos organizado no computador.
+
+A tarefa delegada ao agente envolveu:
+
+- Analisar o documento fornecido.
+- Interpretar as instruções do usuário.
+- Planejar as etapas necessárias.
+- Criar arquivos em Markdown.
+- Organizar pastas e materiais de estudo.
+- Disponibilizar um cronograma de estudos estruturado.
+
+O agente utiliza suas ferramentas de acordo com as necessidades da tarefa, enquanto o usuário acompanha sua execução.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi na prática como um agente de Inteligência Artificial pode executar tarefas dentro de um ambiente de trabalho.
+
+Aprendi que o agente não se limita a apresentar respostas ou sugestões, podendo também analisar documentos, criar arquivos e organizar informações automaticamente.
+
+Também compreendi que não é necessário escrever manualmente todo o código para realizar determinadas tarefas, pois o agente pode utilizar ferramentas e recursos de programação para alcançar o objetivo solicitado.
+
+O usuário continua responsável por acompanhar a execução e validar os resultados apresentados.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
 
 
 
