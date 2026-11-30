@@ -14,11 +14,11 @@
 - [x] Criando uma conta na AWS.
 - [x] AWS — criando uma máquina virtual em nuvem (EC2).
 - [x] Utilizando o WSL.
-- [ ] Questionário.
+- [x] Questionário.
 
 ## 📈 Status
 
-🟡 Curso em andamento.
+🟢 Curso concluído — 100%.
 
 ---
 
@@ -285,4 +285,4 @@ Videoaula estudada — demonstração registrada. Execução pessoal do comando 
 
 Estudei três alternativas para executar Linux: máquinas virtuais locais com VirtualBox, instâncias em nuvem com Amazon EC2 e ambientes integrados ao Windows com WSL. Conheci conceitos de virtualização, instalação do Ubuntu Server, desligamento seguro, autenticação SSH e configuração do hipervisor.
 
-Questionário final pendente de confirmação.
+Questionário final concluído, conforme confirmação do estudante.
