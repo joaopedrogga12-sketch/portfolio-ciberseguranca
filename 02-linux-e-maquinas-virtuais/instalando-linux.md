@@ -13,7 +13,7 @@
 - [x] Desligando máquina virtual — salvar estado.
 - [x] Criando uma conta na AWS.
 - [x] AWS — criando uma máquina virtual em nuvem (EC2).
-- [ ] Utilizando o WSL.
+- [x] Utilizando o WSL.
 - [ ] Questionário.
 
 ## 📈 Status
@@ -250,3 +250,39 @@ Como complemento técnico, é importante proteger a chave privada, restringir o 
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada. Criação de instância e conexão SSH pessoais não confirmadas.
+
+---
+
+## 📖 Aula 09 — Utilizando o WSL
+
+### 🎯 Objetivo da aula
+
+Compreender como executar um ambiente Linux integrado ao Windows por meio do Windows Subsystem for Linux (WSL).
+
+### 💻 Demonstração prática
+
+O professor apresentou a documentação do WSL e abordou a configuração do hipervisor do Windows pelo CMD. Na captura, a configuração hypervisorlaunchtype aparece como Auto.
+
+### ⌨️ Comando estudado
+
+```cmd
+bcdedit /set hypervisorlaunchtype auto
+```
+
+Configura a inicialização automática do hipervisor. Deve ser executado com privilégios administrativos quando necessário, podendo exigir reinicialização. A sintaxe foi normalizada como referência técnica a partir das anotações da aula.
+
+### 💡 O que aprendi
+
+Compreendi que o WSL permite utilizar ferramentas e ambientes Linux dentro do Windows sem configurar manualmente uma máquina virtual tradicional. O WSL 2 utiliza virtualização gerenciada pelo sistema.
+
+### 📌 Status
+
+Videoaula estudada — demonstração registrada. Execução pessoal do comando e instalação do WSL não confirmadas.
+
+---
+
+## 🏁 Conclusão dos conteúdos
+
+Estudei três alternativas para executar Linux: máquinas virtuais locais com VirtualBox, instâncias em nuvem com Amazon EC2 e ambientes integrados ao Windows com WSL. Conheci conceitos de virtualização, instalação do Ubuntu Server, desligamento seguro, autenticação SSH e configuração do hipervisor.
+
+Questionário final pendente de confirmação.
