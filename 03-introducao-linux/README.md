@@ -157,5 +157,10 @@ Seu código-fonte está disponível publicamente, permitindo sua utilização, a
 
 Ambos podem ser utilizados em ambientes corporativos, sendo a escolha dependente das necessidades da infraestrutura e dos serviços utilizados.
 
+Aprendi também que o Linux possui um modelo de desenvolvimento colaborativo e de código aberto, diferentemente do Windows Server, que é um sistema proprietário desenvolvido pela Microsoft.
+
+Compreendi que ambos podem ser utilizados em servidores, apresentando diferentes características, modelos de licenciamento e possibilidades de personalização.
+
+
 
 
