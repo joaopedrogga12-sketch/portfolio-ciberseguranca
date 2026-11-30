@@ -37,3 +37,16 @@ Cada projeto terá uma explicação dos objetivos, ferramentas utilizadas, etapa
 
 📈 Minha evolução
 Estou no início da minha jornada e pretendo atualizar este repositório continuamente, registrando novos conhecimentos e experiências práticas.
+
+## 📂 Trilha de estudos
+
+| Módulo | Situação |
+|---|---|
+| [Inteligência Artificial e Agentes](01-inteligencia-artificial-e-agentes/) | Em andamento |
+| [Linux e Máquinas Virtuais](02-linux-e-maquinas-virtuais/) | Em andamento |
+| Fundamentos de Cibersegurança | A estudar |
+| Pentest e Análise de Vulnerabilidades | A estudar |
+| Avançando na Análise e Proteção Contra Ataques Cibernéticos | A estudar |
+| Projeto Final: Solução Inteligente com Agentes de IA | A estudar |
+
+As anotações distinguem demonstrações das aulas de atividades práticas realizadas pessoalmente.

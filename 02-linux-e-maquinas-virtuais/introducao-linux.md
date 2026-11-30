@@ -20,12 +20,12 @@ Este espaço será utilizado para documentar meus estudos sobre sistemas operaci
 
 - [x] O que é um sistema operacional.
 - [x] O que é o Linux.
-- [ ] Diferenças entre o Linux Desktop e Linux Server.
-- [ ] Materiais de apoio e questionário.
+- [x] Diferenças entre o Linux Desktop e Linux Server.
+- [x] Materiais de apoio e questionário.
 
 ## 📈 Status
 
-🟡 Módulo em andamento.
+🟢 Curso concluído.
 
 ---
 
@@ -161,6 +161,36 @@ Aprendi também que o Linux possui um modelo de desenvolvimento colaborativo e d
 
 Compreendi que ambos podem ser utilizados em servidores, apresentando diferentes características, modelos de licenciamento e possibilidades de personalização.
 
+---
 
+## 📖 Aula 03 — Diferenças entre o Linux Desktop e Linux Server
 
+### 🎯 Objetivo da aula
 
+Compreender as diferenças entre Linux Desktop e Linux Server e o modelo cliente-servidor.
+
+| Característica | Linux Desktop | Linux Server |
+|---|---|---|
+| Finalidade | Uso pessoal e profissional | Fornecimento de serviços |
+| Interface | Geralmente gráfica | Geralmente linha de comando |
+| Aplicações | Navegadores e editores | Bancos de dados, sites e serviços de rede |
+
+### 🌐 Modelo cliente-servidor
+
+O cliente solicita recursos ou serviços; o servidor recebe e processa as solicitações e disponibiliza os recursos pela rede. Por exemplo, um navegador solicita uma página a um servidor web.
+
+### 💡 O que aprendi
+
+Compreendi que o Linux Desktop é voltado à interação direta com o usuário e o Linux Server geralmente ao fornecimento de serviços. Aprendi como clientes e servidores se comunicam por uma rede.
+
+### 🔐 Relação com a cibersegurança
+
+Esse modelo é importante para compreender controle de acesso, proteção de servidores e monitoramento de comunicações.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+## 🏁 Conclusão
+
+Compreendi os fundamentos dos sistemas operacionais, o papel do kernel, as distribuições Linux, as interfaces e o modelo cliente-servidor.

@@ -21,10 +21,11 @@ Este espaço será utilizado para documentar meus estudos sobre ferramentas de I
 - [x] Sua Jornada com IA Começa Aqui.
 - [x] Pergunte e Receba Respostas Inteligentes (Chatbots).
 - [x] Trabalhe Lado a Lado (Copilotos).
-- [ ] Delegue e Acompanhe (Agentes).
+- [x] Delegue e Acompanhe (Agentes).
+
 ## 📈 Status
 
-🟡 Módulo em andamento.
+🟢 Curso concluído.
 
 ## 📖 Aula 01 — De Chatbots a Agentes, o Caminho que Vamos Percorrer
 
@@ -418,11 +419,8 @@ Também compreendi que a utilização de agentes pode aumentar a produtividade, 
 
 Aula estudada — anotações registradas.
 
+---
 
+## 🏁 Conclusão
 
-
-
-
-
-
-
+Compreendi as diferenças entre chatbots, copilotos e agentes, a importância de bons prompts, da integração de ferramentas e da automação de tarefas. A supervisão humana, a validação dos resultados e a proteção de dados são fundamentais para a utilização responsável da IA.
