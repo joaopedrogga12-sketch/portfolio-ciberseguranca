@@ -20,7 +20,7 @@ Este espaço será utilizado para documentar meus estudos sobre ferramentas de I
 
 - [x] Sua Jornada com IA Começa Aqui.
 - [x] Pergunte e Receba Respostas Inteligentes (Chatbots).
-- [ ] Trabalhe Lado a Lado (Copilotos).
+- [x] Trabalhe Lado a Lado (Copilotos).
 - [ ] Delegue e Acompanhe (Agentes).
 ## 📈 Status
 
