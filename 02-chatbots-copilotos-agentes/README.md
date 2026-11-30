@@ -109,5 +109,42 @@ Mesmo com um bom prompt, é importante verificar as informações fornecidas pel
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 03 — Descobrindo o Seu Caminho na Tecnologia
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender, por meio de demonstrações práticas, como utilizar chatbots para explorar áreas de tecnologia e obter orientações profissionais personalizadas.
+
+### 🛠️ Ferramentas apresentadas
+
+- ChatGPT.
+- Google Gemini.
+
+### 💻 Demonstração prática
+
+Durante a aula, foram apresentados exemplos de perguntas relacionadas à escolha de uma carreira na área de tecnologia.
+
+Foi demonstrado como informações sobre a formação, as experiências profissionais, os interesses e a disponibilidade de tempo para estudar podem influenciar as respostas geradas pela Inteligência Artificial.
+
+Também foi possível observar que diferentes ferramentas de IA podem apresentar respostas e recomendações distintas, mesmo quando recebem solicitações semelhantes.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi na prática como a elaboração de uma pergunta pode influenciar as respostas de um chatbot.
+
+Aprendi que ferramentas como ChatGPT e Gemini podem apresentar diferentes perspectivas e sugestões para uma mesma solicitação.
+
+Também compreendi a importância de fornecer informações relevantes, comparar as respostas recebidas e avaliar criticamente as recomendações antes de tomar decisões.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
