@@ -9,7 +9,7 @@
 - [x] Realizando o download do VirtualBox.
 - [x] Instalando o VirtualBox.
 - [x] Criando máquinas virtuais.
-- [ ] Instalando o Linux Ubuntu em MV.
+- [x] Instalando o Linux Ubuntu em MV.
 - [ ] Desligando máquina virtual — salvar estado.
 - [ ] Criando uma conta na AWS.
 - [ ] AWS — criando uma máquina virtual em nuvem (EC2).
@@ -111,3 +111,25 @@ Compreendi como o VirtualBox permite criar e preparar uma máquina virtual utili
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada. Os comandos específicos, os valores das configurações e a execução pessoal não foram confirmados.
+
+---
+
+## 📖 Aula 05 — Instalando o Linux Ubuntu em MV
+
+### 🎯 Objetivo da aula
+
+Compreender a instalação e configuração inicial do Ubuntu Server em uma máquina virtual no VirtualBox.
+
+### 💻 Demonstração prática
+
+O professor demonstrou a instalação do Ubuntu Server em uma máquina virtual hospedada no Windows, incluindo a seleção do idioma, as opções de instalação e a inicialização do sistema.
+
+Na tela de inicialização, foram apresentados registros do cloud-init, a geração de chaves de identificação do servidor SSH e a solicitação de usuário e senha no terminal.
+
+### 💡 O que aprendi
+
+Compreendi que uma máquina virtual permite instalar e configurar um sistema operacional convidado sem substituir o sistema operacional principal. Aprendi sobre as opções iniciais de instalação e o acesso ao Ubuntu Server por meio do terminal.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada. Instalação pessoal e configurações específicas ainda não confirmadas.
