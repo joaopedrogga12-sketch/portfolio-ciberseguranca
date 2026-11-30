@@ -74,6 +74,30 @@ Videoaula estudada — demonstração do professor registrada.
 
 ### 📋 Próximas atividades práticas
 
-- [ ] Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto.
+- [x] Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto.
 - [ ] Skill Destravar Desafio: Entenda os Desafios de Código.
 - [ ] Skill Explicar Conceitos: Aprenda com Exemplos e Analogias.
+
+---
+
+## 📖 Aula 05 — Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto
+
+### 🎯 Objetivo da aula
+
+Compreender como o DIO Agent pode orientar estudantes durante o desenvolvimento de desafios de projeto.
+
+### 💻 Demonstração prática
+
+O professor demonstrou a utilização da skill Destravar Desafio no Google Antigravity, fornecendo o enunciado do desafio, a dificuldade encontrada e o endereço do repositório base.
+
+O agente apresentou sugestões de ferramentas, etapas de desenvolvimento e orientações para documentar e entregar o projeto conforme os requisitos da DIO.
+
+### 💡 O que aprendi
+
+Compreendi que os agentes de IA podem ajudar a interpretar requisitos, organizar ideias e dividir projetos em etapas menores.
+
+Aprendi que é possível solicitar orientações sem receber uma solução pronta, utilizando a IA como apoio ao aprendizado e ao desenvolvimento da autonomia.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada.
