@@ -375,6 +375,50 @@ O usuário continua responsável por acompanhar a execução e validar os result
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 09 — Organizando Imagens e Acessando o Browser com Agentes de IA
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender como os agentes de Inteligência Artificial podem automatizar a organização de arquivos e auxiliar na realização de pesquisas na internet.
+
+### 🛠️ Ferramenta apresentada
+
+- Google Antigravity.
+
+### 💻 Demonstração prática
+
+Durante a aula, o professor demonstrou como um agente de IA pode executar tarefas de organização de arquivos e utilizar o navegador para realizar pesquisas.
+
+Em um dos exemplos, o agente apresentou como resultado:
+
+
+- Criação de 37 pastas.
+- Separação dos arquivos por data de criação.
+
+Também foi abordada a utilização do navegador como ferramenta para auxiliar na realização de pesquisas e na obtenção de informações.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi que os agentes de Inteligência Artificial podem ser eficientes na realização de pesquisas e na automação de tarefas que exigiriam tempo e esforço manual.
+
+Aprendi que esses agentes podem utilizar diferentes ferramentas conforme a necessidade da tarefa, desde a organização de arquivos locais até o acesso ao navegador.
+
+Também compreendi que a utilização de agentes pode aumentar a produtividade, permitindo que o usuário acompanhe os resultados enquanto a IA executa as atividades delegadas.
+
+### 🔐 Relação com a cibersegurança
+
+É importante controlar as permissões concedidas aos agentes, verificar a confiabilidade das informações pesquisadas e supervisionar alterações realizadas em arquivos e sistemas.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
 
