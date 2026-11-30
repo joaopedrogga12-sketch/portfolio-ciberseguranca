@@ -7,7 +7,7 @@
 
 - [x] Distribuições utilizadas no curso.
 - [x] Realizando o download do VirtualBox.
-- [ ] Instalando o VirtualBox.
+- [x] Instalando o VirtualBox.
 - [ ] Criando máquinas virtuais.
 - [ ] Instalando o Linux Ubuntu em MV.
 - [ ] Desligando máquina virtual — salvar estado.
@@ -72,3 +72,15 @@ Como complemento, máquinas virtuais podem ser utilizadas para montar laboratór
 ### 📌 Status
 
 Conteúdo estudado — demonstração registrada. Download e instalação pessoal ainda não confirmados.
+
+---
+
+## 📖 Aula 03 — Instalando o VirtualBox
+
+### 💡 O que aprendi
+
+Acompanhei a demonstração de instalação do VirtualBox, preparando o ambiente de virtualização para a criação de máquinas virtuais e a posterior instalação do Ubuntu Server.
+
+### 📌 Status
+
+Videoaula estudada — demonstração registrada. Instalação pessoal ainda não confirmada.
