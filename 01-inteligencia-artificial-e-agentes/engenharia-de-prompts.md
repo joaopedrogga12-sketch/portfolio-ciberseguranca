@@ -99,3 +99,35 @@ Por isso, fornecer novamente informações essenciais pode ajudar a manter a qua
 ### 📌 Status
 
 Aula estudada — anotações registradas.
+
+---
+
+## 📖 Aula 06 — Elementos Essenciais de um Bom Prompt
+
+### 🎯 Objetivo da aula
+
+Compreender os principais elementos necessários para estruturar um prompt claro e direcionado.
+
+### 📝 Elementos essenciais
+
+| Elemento | Finalidade |
+|---|---|
+| Instrução inicial | Definir claramente a tarefa que o modelo deve realizar. |
+| Contexto adequado | Fornecer informações relevantes para a interpretação da tarefa. |
+| Exemplos | Orientar o modelo sobre o tipo de resultado esperado. |
+| Dados de entrada | Disponibilizar informações que serão utilizadas na tarefa. |
+| Formato de saída | Especificar a estrutura e a apresentação da resposta. |
+
+### 💻 Demonstração da aula
+
+A professora utilizou a criação de uma história para uma campanha de RPG de fantasia como exemplo de prompt estruturado, especificando o cenário, os personagens, exemplos narrativos e o formato esperado da história.
+
+### 💡 O que aprendi
+
+Compreendi que um bom prompt pode ser estruturado com uma instrução clara, contexto adequado, exemplos, dados de entrada e formato de saída.
+
+Aprendi que esses elementos ajudam a reduzir ambiguidades e a obter respostas mais alinhadas ao objetivo da solicitação.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
