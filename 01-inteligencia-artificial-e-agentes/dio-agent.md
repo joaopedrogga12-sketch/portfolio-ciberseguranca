@@ -76,7 +76,7 @@ Videoaula estudada — demonstração do professor registrada.
 
 - [x] Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto.
 - [x] Skill Destravar Desafio: Entenda os Desafios de Código.
-- [ ] Skill Explicar Conceitos: Aprenda com Exemplos e Analogias.
+- [x] Skill Explicar Conceitos: Aprenda com Exemplos e Analogias.
 
 ---
 
@@ -127,3 +127,43 @@ Aprendi que solicitar dicas e explicações, em vez de apenas pedir o código co
 ### 📌 Status
 
 Videoaula estudada — demonstração do professor registrada.
+
+---
+
+## 📖 Aula 07 — Skill Explicar Conceitos: Aprenda com Exemplos e Analogias
+
+### 🎯 Objetivo da aula
+
+Compreender como o DIO Agent pode explicar conceitos técnicos de maneira didática e contextualizada.
+
+### 💻 Demonstração prática
+
+O professor solicitou uma explicação sobre agentes de IA e harness, informando seu nível de conhecimento e o contexto do curso. O agente consultou arquivos do projeto para contextualizar a explicação e utilizou exemplos e analogias para facilitar a compreensão.
+
+### 🧩 Skills do DIO Agent
+
+| Skill | Finalidade |
+|---|---|
+| Plano de estudos | Organizar a aprendizagem e distribuir atividades. |
+| Destravar desafio | Orientar a resolução de desafios de projeto e código. |
+| Explicar conceito | Explicar assuntos por meio de exemplos e analogias. |
+
+O agente pode selecionar a skill adequada conforme a necessidade identificada na solicitação.
+
+### 💡 O que aprendi
+
+Compreendi que um agente de IA pode adaptar explicações ao nível de conhecimento do estudante e utilizar o contexto disponível para facilitar a aprendizagem de conceitos técnicos.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada.
+
+---
+
+## 🏁 Conclusão do curso
+
+Ao longo do curso, conheci o DIO Agent, o conceito de harness e as etapas de preparação e configuração do agente. Estudei suas aplicações no planejamento de estudos, na orientação de desafios de projeto e código e na explicação de conceitos.
+
+Compreendi que agentes de IA podem contribuir para a organização e a autonomia do estudante, oferecendo orientações contextualizadas sem necessariamente entregar soluções prontas.
+
+As atividades práticas foram registradas como demonstrações do professor.
