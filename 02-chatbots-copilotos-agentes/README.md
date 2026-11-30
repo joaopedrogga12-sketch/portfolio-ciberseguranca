@@ -193,6 +193,50 @@ Ao utilizar copilotos integrados a outras ferramentas, é importante verificar a
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 05 — Estruturando seu Plano com Sugestões em Tempo Real
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender como utilizar copilotos de Inteligência Artificial para criar, organizar e aprimorar documentos durante o fluxo de trabalho.
+
+### 🛠️ Ferramentas apresentadas
+
+- Google Docs.
+- Google Gemini integrado ao Google Docs.
+
+### 💻 Demonstração prática
+
+Durante a aula, o professor demonstrou como utilizar o Gemini integrado ao Google Docs para elaborar e aprimorar um plano de estudos personalizado.
+
+Foram apresentadas possibilidades como:
+
+- Criar documentos estruturados com auxílio da IA.
+- Solicitar alterações no conteúdo durante a edição.
+- Resumir textos considerados muito extensos.
+- Ajustar a organização das informações.
+- Utilizar materiais de referência disponíveis no Google Drive.
+- Receber sugestões sem precisar sair do ambiente de trabalho.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi na prática como os copilotos de Inteligência Artificial podem melhorar o fluxo de trabalho.
+
+Aprendi que, utilizando o Gemini integrado ao Google Docs, é possível solicitar ajustes, reorganizar informações e aprimorar documentos durante sua elaboração.
+
+Também compreendi que essa integração pode reduzir a necessidade de alternar entre diferentes ferramentas, tornando o processo de trabalho mais organizado e produtivo.
+
+O usuário continua responsável por revisar e validar as sugestões apresentadas pela Inteligência Artificial.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
 
