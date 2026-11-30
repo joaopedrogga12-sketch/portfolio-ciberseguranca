@@ -69,3 +69,33 @@ Compreendi que os LLMs utilizam mecanismos de atenção para relacionar informa�
 ### 📌 Status
 
 Aula estudada — demonstração da professora registrada.
+
+---
+
+## 📖 Aula 05 — Como os Modelos de Linguagem "Lembram" do que foi Dito?
+
+### 🎯 Objetivo da aula
+
+Compreender como os modelos de linguagem utilizam a janela de contexto para manter a continuidade das conversas.
+
+### 🧠 Janela de contexto (Context Window)
+
+A janela de contexto representa o limite de tokens que um modelo consegue considerar em determinado processamento. As mensagens anteriores disponíveis nesse contexto permitem que o modelo produza respostas relacionadas ao que já foi discutido.
+
+### 🔤 Limite de tokens
+
+Quando o limite de contexto é atingido, informações antigas podem ser removidas para dar espaço às novas. Dependendo da aplicação, também podem ser resumidas ou selecionadas.
+
+Como complemento técnico, a memória persistente oferecida por algumas aplicações é um recurso distinto da janela de contexto.
+
+### 💡 O que aprendi
+
+Compreendi que os modelos de linguagem não lembram das informações da mesma maneira que uma pessoa. Eles utilizam os tokens disponíveis na janela de contexto para manter a continuidade das respostas.
+
+Aprendi que existe um limite para a quantidade de informações processadas e que detalhes anteriores podem deixar de estar disponíveis conforme a conversa cresce.
+
+Por isso, fornecer novamente informações essenciais pode ajudar a manter a qualidade das respostas em conversas extensas.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
