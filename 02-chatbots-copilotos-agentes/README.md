@@ -288,6 +288,50 @@ Também compreendi que o desenvolvedor continua responsável por entender, revis
 
 Aula estudada — anotações registradas.
 
+---
+
+## 📖 Aula 07 — O Que Muda Quando a IA Decide e Executa
+
+**Curso:** Potencializando Seus Estudos e Carreira com IA — DIO  
+**Bootcamp:** Santander Cibersegurança do Zero à Prática
+
+### 🎯 Objetivo da aula
+
+Compreender o funcionamento dos agentes de Inteligência Artificial e suas diferenças em relação aos chatbots e copilotos.
+
+### 🤖 O que são agentes de IA?
+
+Agentes de Inteligência Artificial são sistemas capazes de analisar objetivos, planejar ações e executar tarefas com determinado nível de autonomia.
+
+O usuário fornece instruções sobre o resultado desejado, enquanto o agente pode decidir quais ferramentas utilizar e em quais etapas utilizá-las, dentro das capacidades e permissões disponíveis.
+
+### 🔄 Diferenças entre chatbots, copilotos e agentes
+
+- **Chatbots:** respondem às perguntas e solicitações do usuário.
+- **Copilotos:** auxiliam o usuário durante a execução de atividades.
+- **Agentes:** planejam e executam tarefas delegadas com maior autonomia.
+
+### 💻 Proposta de aplicação prática
+
+Utilizar o Google Antigravity como agente de IA para transformar o plano de estudos elaborado nas aulas anteriores em um ambiente de trabalho organizado, contendo pastas e arquivos prontos para utilização.
+
+### 💡 O que aprendi
+
+Nesta aula, compreendi que os agentes de Inteligência Artificial possuem um nível de autonomia maior em comparação aos chatbots e copilotos.
+
+Aprendi que, ao receber uma tarefa, o agente pode analisar a situação, definir as etapas necessárias, escolher quais ferramentas utilizar e executar as ações.
+
+Também compreendi que o usuário pode acompanhar o progresso e avaliar os resultados, sem precisar executar manualmente cada etapa do processo.
+
+### 🔐 Relação com a cibersegurança
+
+Como os agentes podem executar ações e acessar arquivos, é importante controlar suas permissões, acompanhar suas atividades e revisar os resultados para evitar alterações indevidas ou exposição de informações confidenciais.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+
 
 
 
