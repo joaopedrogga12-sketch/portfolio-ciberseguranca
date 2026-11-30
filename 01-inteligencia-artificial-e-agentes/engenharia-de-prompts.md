@@ -6,13 +6,13 @@
 ## 📝 Conteúdos estudados
 
 - [x] Introdução.
-- [ ] Visão Geral da Engenharia de Prompts.
+- [x] Visão Geral da Engenharia de Prompts.
 - [ ] Aplicações Práticas da Engenharia de Prompts.
 - [ ] Leve seus Prompts ao Próximo Nível.
 
 ## 📈 Status
 
-🟡 Curso em andamento — 25%.
+🟡 Curso em andamento — 50%.
 
 ---
 
@@ -131,3 +131,31 @@ Aprendi que esses elementos ajudam a reduzir ambiguidades e a obter respostas ma
 ### 📌 Status
 
 Aula estudada — anotações registradas.
+
+---
+
+## 📖 Aula 07 — Engenharia de Prompts no Dia a Dia
+
+### 🎯 Objetivo da aula
+
+Compreender como aplicar a Engenharia de Prompts em atividades pessoais e profissionais.
+
+### 🛠️ Ferramenta apresentada
+
+- Microsoft Copilot.
+
+### 💻 Demonstração prática
+
+A professora apresentou modelos de prompts para planejamento de metas pessoais e preparação para entrevistas de emprego.
+
+No exemplo de desenvolvimento pessoal, o prompt considera objetivos, disponibilidade de tempo e orçamento, solicitando metas mensuráveis, recursos de aprendizagem, cronograma semanal, acompanhamento do progresso e estratégias para superar obstáculos.
+
+Também foi apresentado um modelo de prompt para simular entrevistas de emprego considerando o perfil profissional e as características da vaga.
+
+### 💡 O que aprendi
+
+Compreendi que a Engenharia de Prompts pode ser aplicada em atividades do cotidiano, não apenas na programação. Fornecer contexto, objetivos, limitações e um formato de saída ajuda a obter sugestões mais adequadas às necessidades do usuário.
+
+### 📌 Status
+
+Aula estudada — demonstração da professora registrada.
