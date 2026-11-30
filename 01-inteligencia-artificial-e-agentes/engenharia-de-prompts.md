@@ -7,12 +7,12 @@
 
 - [x] Introdução.
 - [x] Visão Geral da Engenharia de Prompts.
-- [ ] Aplicações Práticas da Engenharia de Prompts.
+- [x] Aplicações Práticas da Engenharia de Prompts.
 - [ ] Leve seus Prompts ao Próximo Nível.
 
 ## 📈 Status
 
-🟡 Curso em andamento — 50%.
+🟡 Curso em andamento — 75%.
 
 ---
 
@@ -189,3 +189,30 @@ Como complemento ao conteúdo estudado, é importante verificar informações em
 ### 📌 Status
 
 Aula estudada — anotações registradas.
+
+---
+
+## 📖 Aula 09 — Considerações Finais e Próximos Passos
+
+### 💡 O que aprendi
+
+Compreendi que os fundamentos estudados são uma base para continuar aprimorando a comunicação com modelos de linguagem.
+
+A professora recomendou aprofundar os estudos em duas áreas:
+
+- Técnicas de Engenharia de Prompts.
+- Parâmetros de inferência.
+
+Esses assuntos representam próximos passos de aprendizagem, e não competências já dominadas.
+
+### 📌 Status
+
+Aula estudada — anotações registradas.
+
+---
+
+## 🏁 Conclusão do curso
+
+Ao longo do curso, aprendi sobre tokenização, mecanismos de atenção, janela de contexto, estruturação de prompts, aplicações cotidianas e cuidados com alucinações. Compreendi a importância de formular instruções claras e avaliar criticamente as respostas da IA.
+
+Pretendo aprofundar meus conhecimentos em técnicas de Engenharia de Prompts e parâmetros de inferência.
