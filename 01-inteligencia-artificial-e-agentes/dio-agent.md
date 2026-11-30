@@ -5,14 +5,14 @@
 
 ## 📝 Conteúdos estudados
 
-- [ ] Introdução ao DIO Agent: Seu Parceiro de Jornada.
-- [ ] Passo 1: Instale um Harness.
-- [ ] Passo 2: Configure o DIO Agent.
+- [x] Introdução ao DIO Agent: Seu Parceiro de Jornada.
+- [x] Passo 1: Instale um Harness.
+- [x] Passo 2: Configure o DIO Agent.
 - [ ] Passo 3: Hands On!
 
 ## 📈 Status
 
-🟡 Curso em andamento.
+🟡 Curso em andamento — 75% das seções concluídas.
 
 ---
 
@@ -33,4 +33,47 @@ Compreendi que o DIO Agent funciona como um mentor de estudos, auxiliando na ela
 
 ### 📌 Status
 
-Videoaula introdutória estudada — anotações registradas. Instalação e configuração ainda não realizadas.
+Introdução estudada — anotações registradas.
+
+---
+
+## 📖 Aulas 02 e 03 — Instalação de um Harness e Configuração do DIO Agent
+
+### 💡 O que aprendi
+
+Conheci as etapas de preparação do ambiente de interação com o agente e de configuração do DIO Agent para utilização como mentor de estudos.
+
+As duas seções foram concluídas na DIO. Não foram registrados comandos nem evidências de instalação ou configuração pessoal.
+
+---
+
+## 📖 Aula 04 — Skill Plano de Estudos: Organize Sua Jornada de Aprendizagem
+
+### 🎯 Objetivo da aula
+
+Compreender como utilizar a skill de planejamento de estudos do DIO Agent para organizar uma jornada de aprendizagem.
+
+### 🛠️ Ferramenta apresentada
+
+- Google Antigravity como harness.
+- DIO Agent — skill `study-plan`.
+
+### 💻 Demonstração prática
+
+O professor demonstrou a criação de um plano de estudos com base no objetivo de concluir um bootcamp, no endereço da trilha da DIO e no nível de conhecimento do estudante.
+
+O agente apresentou um cronograma semanal com atividades, metas de aprendizagem e materiais complementares, considerando os conteúdos da trilha.
+
+### 💡 O que aprendi
+
+Compreendi que um agente de IA pode auxiliar na organização da agenda de estudos, distribuindo atividades e objetivos ao longo da semana e sugerindo recursos complementares.
+
+### 📌 Status
+
+Videoaula estudada — demonstração do professor registrada.
+
+### 📋 Próximas atividades práticas
+
+- [ ] Skill Destravar Desafio: Saia do Zero nos Desafios de Projeto.
+- [ ] Skill Destravar Desafio: Entenda os Desafios de Código.
+- [ ] Skill Explicar Conceitos: Aprenda com Exemplos e Analogias.
