@@ -138,4 +138,24 @@ O conhecimento sobre Linux é importante para diversas atividades de segurança 
 
 Aula estudada — anotações registradas.
 
+### 🌐 Desenvolvimento e código aberto
+
+O kernel Linux é desenvolvido de forma colaborativa por uma comunidade internacional de desenvolvedores, com contribuições de empresas e profissionais de tecnologia.
+
+Seu código-fonte está disponível publicamente, permitindo sua utilização, análise, modificação e distribuição, respeitando os termos de sua licença.
+
+### ⚖️ Diferenças entre Linux e Windows Server
+
+| Característica | Linux | Windows Server |
+|---|---|---|
+| Código-fonte | Aberto | Proprietário |
+| Desenvolvimento | Comunidades e empresas | Microsoft |
+| Licenciamento | Varia conforme a distribuição | Licenciamento comercial |
+| Interface | Gráfica e terminal | Gráfica e linha de comando |
+| Personalização | Ampla possibilidade de personalização | Limitada aos recursos disponíveis |
+| Aplicações | Servidores, redes e desenvolvimento | Servidores e ambientes corporativos |
+
+Ambos podem ser utilizados em ambientes corporativos, sendo a escolha dependente das necessidades da infraestrutura e dos serviços utilizados.
+
+
 
